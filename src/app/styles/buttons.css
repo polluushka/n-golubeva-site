@@ -5,11 +5,11 @@ button {
 
 .custom-button {
     border: 2px solid var(--accent);
-    font-size: 1rem;
+    font-size: var(--size-standart);
     font-family: "Manrope";
     font-weight: 400;
     font-style: normal;
-    padding: 0.625rem 1.25rem;
+    padding: var(--size-small) var(--size-h3);
     color: var(--accent);
     transition: 0.3s ease;
 }
@@ -21,25 +21,25 @@ button {
 
 .burger-menu, .cross-nav {
     color: var(--text);
-    width: 1.5rem;
-    height: 1.5rem;
+    width: var(--size-standart-half);
+    height: var(--size-standart-half);
     display: none;
 }
 
 .cross-nav {
     color: var(--text);
     display: none;
-    width: 1rem;
-    height: 1rem;
+    width: var(--size-standart);
+    height: var(--size-standart);
     justify-self: end;
-    margin-bottom: 1rem;
+    margin-bottom: var(--size-standart);
 }
 
 .button-more {
     width: 100%;
-    padding: 0.625rem 0;
+    padding: var(--size-small) 0;
     border-top: 1px solid var(--line);
-    font-size: 1rem;
+    font-size: var(--size-standart);
     color: var(--snd-accent);
     font-family: "Manrope";
     font-weight: 400;
@@ -50,15 +50,6 @@ button {
 .button-more:hover {
     color: var(--text);
     border-color: var(--text);
-}
-
-.scroll-buttons-container {
-    height: 21rem;
-    position: absolute;
-    pointer-events: none;
-    width: 100%;
-    z-index: 98;
-    display: flex;
 }
 
 .scroll-button {

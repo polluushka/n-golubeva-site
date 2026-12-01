@@ -13,13 +13,20 @@
 }
 
 .header-link {
-    font-size: var(--size-standart);
+   font-size: var(--size-standart); 
+   transition: 0.3s ease;
+   color: var(--snd-accent);
+   border-bottom: 1px solid transparent;
+}
+
+.header-link:hover {
+    border-bottom: 1px solid var(--line);
 }
 
 .logo-link {
     font-family: var(--title-font), sans-serif;
     font-weight: 400;
-    font-size: 1.5rem;
+    font-size: var(--size-standart-half);
 }
 
 .home-description {
@@ -30,7 +37,7 @@
     font-family: var(--title-font), sans-serif;
     font-size: var(--size-h2);
     font-weight: 600;
-    margin-bottom: 1.25rem;
+    margin-bottom: var(--size-h3);
 }
 
 .subtitle {
@@ -40,10 +47,10 @@
 }
 
 .tag-item{
-    font-size: 1rem;
+    font-size: var(--size-standart);
     border: 1px solid var(--snd-accent);
     color: var(--snd-accent);
-    padding: 0.3125rem 0.625rem;
+    padding: 0.3125rem var(--size-small);
     width: fit-content;
     font-weight: 400;
 }
@@ -51,7 +58,7 @@
 .title-card {
     font-family: var(--text-font), sans-serif;
     font-weight: 700;
-    font-size: 1.25rem;
+    font-size: var(--size-h3);
     hyphens: auto;
     line-height: 120%;
 }
@@ -66,15 +73,7 @@
 }
 
 .marker-list li {
-    margin-left: 1.5rem;
-}
-
-.input-custom {
-    font-family: var(--text-font), sans-serif;
-    border: 1px solid var(--bg);
-    font-size: var(--size-standart);
-    padding: var(--size-decreased) var(--size-standart);
-    outline: none;
+    margin-left: var(--size-standart-half);
 }
 
 .icon-link {
@@ -86,7 +85,7 @@
 }
 
 .icon-link span {
-    width: 1rem;
+    width: var(--size-standart);
     height: auto;
 }
 
@@ -111,12 +110,12 @@
 
 @media (max-width: 640px) {
     .title-block {
-        margin-left: 1rem;
+        margin-left: var(--size-standart);
     }
 }
 
 @media (max-width: 420px) {
     .big-title {
-        font-size: 2.5rem;
+        font-size: var(--size-doubled-half);
     }
 }

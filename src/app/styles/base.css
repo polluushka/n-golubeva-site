@@ -16,11 +16,15 @@
   --text-font: "Manrope";
   --title-font: "Playfair Display";
   --size-half: 0.5rem;
+  --size-small: 0.625rem;
   --size-decreased: 0.875rem;
   --size-standart: 1rem;
   --size-increased: 1.125rem;
   --size-h3: 1.25rem;
+  --size-standart-half: 1.5rem;
   --size-h2: 1.75rem;
+  --size-doubled: 2rem;
+  --size-doubled-half: 2.5rem;
 }
 
 html {
