@@ -11,19 +11,20 @@ type HomeProps = {
 
 const Home = ({ content }: HomeProps) => {
     return(
-        <div id="home">
+        <section id="home">
             <div className="home-content-text">
-                <h1 className="text-special h1-home">
-                    <span className="h1-regular">{ content.title_normal }</span><br/>
-                    <span className="h1-italic">{ content.title_italic }</span>
+                <h1 className="big-title text-(--accent)">
+                    <span className="non-italic">{ content.title_normal }</span><br/>
+                    <span className="italic ml-[6.25rem]">{ content.title_italic }</span>
                 </h1>
-                <p className="text-default home-description">{ content.description }</p>
+                <p className="text-default text-(length:--size-increased) text-(--text) 
+                    w-[90%] min-[421px]:w-[80%] min-[641px]:w-[50%] min-[921px]:w-[35%]">{ content.description }</p>
                 <Button content={ content.button }></Button>
             </div>
             <div className="home-banner-container">
                 <img src="#" alt="" className="custom-img" />
             </div>
-        </div>
+        </section>
     )
 }
 

@@ -97,7 +97,20 @@ export const translations = {
                 job_title: "Бакалавр",
                 responsibilities: ["Факультет архитектуры и дизайна, Ландшафтный архитектор"]
             }
-        ]
+        ],
+        contacts: {
+            title: "Давайте познакомимся",
+            description: "Есть идея или интересный проект? Буду рада обсудить сотрудничество!",
+            connection: {
+                telegram: "https://t.me/Natali_Nega",
+                viber: "",
+                vk: "",
+                tel: "+7 (967) 712-99-95",
+                email: "n.katikova@yandex.ru"
+            }
+        },
+        copyright: "Наталья Голубева. Все права защищены.",
+        development: "Дизайн и разработка сайта — Полина Катикова"
     },
 
     en: {
@@ -197,7 +210,20 @@ export const translations = {
                 job_title: "Бакалавр",
                 responsibilities: ["Факультет архитектуры и дизайна, Ландшафтный архитектор"]
             }
-        ]
+        ],
+        contacts: {
+            title: "Let's connect",
+            description: "Have an idea or an interesting project? I'd be happy to discuss working together!",
+            connection: {
+                telegram: "https://t.me/Natali_Nega",
+                viber: "",
+                vk: "",
+                tel: "+7 (967) 712-99-95",
+                email: "n.katikova@yandex.ru"
+            }
+        },
+        copyright: "Natalya Golubeva. All rights reserved.",
+        development: "Designed & Developed by Polina Katikova"
     },
 }
 

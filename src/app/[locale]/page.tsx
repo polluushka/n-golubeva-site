@@ -7,6 +7,8 @@ import Home from "@/components/Home";
 import Works from "@/components/Works";
 import About from "@/components/About";
 import Experience from "@/components/Experience";
+import Contacts from "@/components/Contacts";
+import Footer from "@/components/Footer";
 
 type PageProp = {
     params: Promise<{ locale: Locale }>;
@@ -14,7 +16,6 @@ type PageProp = {
 
 export default async function Page({ params } : PageProp) {
     const { locale } = await params;
-
     const currentLocale: Locale = locale;
     const content = translations[currentLocale];
 
@@ -22,13 +23,15 @@ export default async function Page({ params } : PageProp) {
 
     return(
         <div className="app">
-            <div className="custom-container">
-                <Header locale={ currentLocale } navigation={ content.navigation } name={ content.name } />
+            <Header locale={ currentLocale } navigation={ content.navigation } name={ content.name } />
+            <main className="custom-container">
                 <Home content={ content.home } />
                 <Works title_block={ content.navigation.works } works={ content.works } />
                 <About title_block={ content.navigation.about } about={ content.about } />
                 <Experience title_block={ content.navigation.experience } experience={ content.experience } />
-            </div>
+            </main>
+            <Contacts title={ content.contacts.title } description={ content.contacts.description } connection={ content.contacts.connection } />
+            <Footer name={ content.name } copyright={ content.copyright } development={ content.development } />
         </div>
     )
 }

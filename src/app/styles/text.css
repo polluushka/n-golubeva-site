@@ -1,69 +1,42 @@
-.text-default {
-    font-family: "Manrope", sans-serif;
-    font-style: normal;
-}
-
-.standart-p {
-    line-height: 170%;
-    font-size: 1rem;
-    font-weight: 400;
-    color: var(--text);
-}
-
-.text-special {
-    font-family: "Playfair Display", sans-serif;
-    font-style: normal;
-    color: var(--accent);
-}
-
-.logo-link {
-    font-weight: 400;
-    font-size: 1.5rem;
-}
-
-.h1-home {
+.big-title {
+    font-family: var(--title-font), sans-serif;
     font-size: 4.375rem;
     font-weight: 400;
     line-height: 120%;
 }
 
-.h1-regular {
+.text-default {
+    font-family: var(--text-font), sans-serif;
     font-style: normal;
+    font-weight: 400;
+    line-height: 170%;
 }
 
-.h1-italic {
-    font-style: italic;
-    margin-left: 6.25rem;
+.header-link {
+    font-size: var(--size-standart);
+}
+
+.logo-link {
+    font-family: var(--title-font), sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
 }
 
 .home-description {
-    font-weight: 400;
-    color: var(--text);
-    font-size: 1.125rem;
     width: 35%;
 }
 
 .title-block {
-    font-size: 1.75rem;
+    font-family: var(--title-font), sans-serif;
+    font-size: var(--size-h2);
     font-weight: 600;
     margin-bottom: 1.25rem;
 }
 
-.work-item-title {
-    font-size: 1.125rem;
-    font-weight: 400;
-    color: var(--text);
-}
-
-.work-item-description {
-    font-size: 1rem;
-    font-weight: 400;
-    color: var(--snd-accent);
-}
-
 .subtitle {
+    font-family: var(--title-font), sans-serif;
     font-weight: 600;
-    font-size: 1.125rem;
+    font-size: var(--size-increased);
 }
 
 .tag-item{
@@ -75,17 +48,12 @@
     font-weight: 400;
 }
 
-.title-experience {
+.title-card {
+    font-family: var(--text-font), sans-serif;
     font-weight: 700;
     font-size: 1.25rem;
-    color: var(--accent);
     hyphens: auto;
-}
-
-.label-experience {
-    font-weight: 400;
-    font-size: 0.875rem;
-    color: var(--text);
+    line-height: 120%;
 }
 
 .marker-list {
@@ -101,37 +69,54 @@
     margin-left: 1.5rem;
 }
 
-@media (max-width: 920px) {
-    .h1-home {
-        font-size: 4rem;
-    }
+.input-custom {
+    font-family: var(--text-font), sans-serif;
+    border: 1px solid var(--bg);
+    font-size: var(--size-standart);
+    padding: var(--size-decreased) var(--size-standart);
+    outline: none;
+}
 
-    .home-description {
-        width: 50%;
+.icon-link {
+    display: flex;
+    align-items: center;
+    text-decoration: underline;
+    gap: var(--size-half);
+    transition: 0.3s ease;
+}
+
+.icon-link span {
+    width: 1rem;
+    height: auto;
+}
+
+.network-link {
+    width: 3rem;
+    height: auto;
+    align-self: center;
+    transition: 0.3s ease;
+}
+
+.icon-link:hover,
+.network-link:hover {
+    color: var(--snd-color);
+}
+
+
+@media (max-width: 920px) {
+    .big-title {
+        font-size: 4rem;
     }
 }
 
 @media (max-width: 640px) {
-
     .title-block {
-        margin-left: 1rem;
-    }
-
-
-    .home-description {
-        width: 80%;
-    }
-
-    .work-item-info {
         margin-left: 1rem;
     }
 }
 
 @media (max-width: 420px) {
-    .h1-home {
-        font-size: 3rem;
-    }
-    .home-description {
-        width: 90%;
+    .big-title {
+        font-size: 2.5rem;
     }
 }

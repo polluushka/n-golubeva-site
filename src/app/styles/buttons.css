@@ -11,6 +11,12 @@ button {
     font-style: normal;
     padding: 0.625rem 1.25rem;
     color: var(--accent);
+    transition: 0.3s ease;
+}
+
+.custom-button:hover {
+    background-color: var(--accent);
+    color: var(--bg);
 }
 
 .burger-menu, .cross-nav {
@@ -38,7 +44,45 @@ button {
     font-family: "Manrope";
     font-weight: 400;
     font-style: normal;
+    transition: 0.3s ease;
 }
+
+.button-more:hover {
+    color: var(--text);
+    border-color: var(--text);
+}
+
+.scroll-buttons-container {
+    height: 21rem;
+    position: absolute;
+    pointer-events: none;
+    width: 100%;
+    z-index: 98;
+    display: flex;
+}
+
+.scroll-button {
+    color: var(--snd-accent);
+    align-self: center;
+    transition: 0.2s ease;
+    pointer-events: auto;
+    position: absolute;
+}
+
+.scroll-button:hover {
+    color: var(--accent);
+}
+
+#scroll-left {
+    left: 0;
+    transform: translateX(-2rem);
+}
+
+#scroll-right {
+    right: 0;
+    transform: translateX(2rem);
+}
+
 
 @media (max-width: 640px) {
     .header-nav {
@@ -48,5 +92,13 @@ button {
 
     .burger-menu, .cross-nav {
         display: block;
+    }
+    
+    .burger-menu, .cross-nav {
+        display: block;
+    }
+
+    .scroll-button {
+        display: none;
     }
 }
