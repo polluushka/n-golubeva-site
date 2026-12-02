@@ -22,7 +22,7 @@ const Home = ({ content }: HomeProps) => {
                 <Button content={ content.button }></Button>
             </div>
             <div className="home-banner-container">
-                <img src="#" alt="" className="custom-img" />
+                <img src="#" alt="" className="size-full" />
             </div>
         </section>
     )

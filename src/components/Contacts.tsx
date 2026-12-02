@@ -1,8 +1,6 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faTelegram, faViber, faVk } from '@fortawesome/free-brands-svg-icons';
 import { faEnvelope, faPhone, faCopy } from '@fortawesome/free-solid-svg-icons';
-import Button from './Button';
-import { height, width } from '@fortawesome/free-brands-svg-icons/fa11ty';
 
 type ContactsProps = {
     title: string;

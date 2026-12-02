@@ -3,8 +3,6 @@ import ExperienceCard from "./ExperienceCard";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faAngleLeft, faAngleRight } from '@fortawesome/free-solid-svg-icons';
 import { useEffect, useState } from "react";
-import calculateHeightHeader from "@/app/functions/calculateHeightHeader";
-
 
 type ExperienceItem = {
     type_experience: string;
@@ -37,8 +35,6 @@ const ExperienceControls = ({ experience }: ExperienceProps) => {
             if ((clientWidth <= 920 && experience.length > 2) 
                 || (clientWidth > 920 && experience.length > 4)) setUsButtons(true);
         }
-
-        calculateHeightHeader();
     }, []);
 
     useEffect(() => {

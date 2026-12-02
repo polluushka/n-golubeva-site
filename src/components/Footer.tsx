@@ -11,7 +11,7 @@ const Footer = ({ name, copyright, development }: FooterProps) => {
                 <a className="logo-link text-(--accent)" href="#home">{ name }</a>
             </div>
 
-            <div className="">
+            <div>
                 <p className="text-default text-(--snd-accent) text-(length:--size-decreased)">© {new Date().getFullYear()} { copyright }</p>
                 <p className="text-default text-(--snd-accent) text-(length:--size-decreased)">{ development }</p>
             </div> 

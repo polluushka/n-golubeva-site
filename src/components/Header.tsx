@@ -1,7 +1,8 @@
 import type { Locale } from "@/lib/i18n";
-import ButtonIconNav from "./ButtonIconNav";
+import ButtonIconNav from "./client/ButtonIconNav";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faBars, faXmark } from '@fortawesome/free-solid-svg-icons';
+import Link from "next/link";
 
 type HeaderProps = {
     locale: Locale;
@@ -28,11 +29,11 @@ const Header = ({ locale, navigation, name } : HeaderProps) => {
                 <div className="header-nav-container">
                     <ButtonIconNav icon={ <FontAwesomeIcon icon={faXmark} /> } classname="cross-nav" />
                     <nav className="header-nav">
-                        <a className="text-default header-link" href="#home">{ navigation.home }</a>
-                        <a className="text-default header-link" href="#works">{ navigation.works }</a>
-                        <a className="text-default header-link" href="#about">{ navigation.about }</a>
-                        <a className="text-default header-link" href="#experience">{ navigation.experience }</a>
-                        <a className="text-default header-link" href="#contacts">{ navigation.contacts }</a>                
+                        <Link className="text-default header-link" href={`/${locale}/#home`}>{ navigation.home }</Link>
+                        <Link className="text-default header-link" href={`/${locale}/#works`}>{ navigation.works }</Link>
+                        <Link className="text-default header-link" href={`/${locale}/#about`}>{ navigation.about }</Link>
+                        <Link className="text-default header-link" href={`/${locale}/#experience`}>{ navigation.experience }</Link>
+                        <Link className="text-default header-link" href={`/${locale}/#contacts`}>{ navigation.contacts }</Link>
                     </nav>
                 </div>
             </div>

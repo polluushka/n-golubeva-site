@@ -1,4 +1,4 @@
-import ExperienceControls from "./ExperienceControls";
+import ExperienceControls from "./client/ExperienceControls";
 
 type ExperienceItem = {
     type_experience: string;

@@ -15,7 +15,7 @@ const About = ({ title_block, about }: AboutProps) => {
             <h2 className="title-block text-(--accent)">{ title_block }</h2>
             <div className="about-container">
                 <div className="about-img-container">
-                    <img src="#" alt="" className="custom-img" />
+                    <img src="#" alt="" className="size-full" />
                 </div>
                 <div className="about-info">
                     <p className="text-default text-(length:--size-standart) text-(--text)">{ about.description }</p>

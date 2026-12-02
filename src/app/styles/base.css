@@ -42,12 +42,20 @@ body {
 
 .app {
   max-width: 1920px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .custom-container {
   position: relative;
   width: 80%;
-  margin: auto;
+  margin: var(--header-height) auto 0 auto;
+  flex: 1;
+}
+
+section {
+  scroll-margin-top: var(--header-height);
 }
 
 .inactive-bg {

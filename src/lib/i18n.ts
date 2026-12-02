@@ -17,25 +17,36 @@ export const translations = {
         },
         works: [
             {
+                id: 1,
                 name_project: "Название проекта №1",
                 category: "Категория",
                 adress: "Адрес",
                 img: "#",
             },
             {
+                id: 2,
                 name_project: "Название проекта №2",
                 category: "Категория",
                 adress: "Адрес",
                 img: "#",
             },
             {
+                id: 3,
                 name_project: "Название проекта №3",
                 category: "Категория",
                 adress: "Адрес",
                 img: "#",
             },
             {
+                id: 4,
                 name_project: "Название проекта №4",
+                category: "Категория",
+                adress: "Адрес",
+                img: "#",
+            },
+            {
+                id: 5,
+                name_project: "Название проекта №5",
                 category: "Категория",
                 adress: "Адрес",
                 img: "#",
@@ -130,25 +141,36 @@ export const translations = {
         },
         works: [
             {
+                id: 1,
                 name_project: "Name Prpject #1",
                 category: "Category",
                 adress: "Address",
                 img: "#",
             },
             {
+                id: 2,
                 name_project: "Name Prpject #2",
                 category: "Category",
                 adress: "Address",
                 img: "#",
             },
             {
+                id: 3,
                 name_project: "Name Prpject #3",
                 category: "Category",
                 adress: "Address",
                 img: "#",
             },
             {
+                id: 4,
                 name_project: "Name Prpject #4",
+                category: "Category",
+                adress: "Address",
+                img: "#",
+            },
+            {
+                id: 5,
+                name_project: "Name Prpject #5",
                 category: "Category",
                 adress: "Address",
                 img: "#",
