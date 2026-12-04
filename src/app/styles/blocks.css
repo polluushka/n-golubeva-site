@@ -18,7 +18,36 @@
 
 .header-nav {
     display: flex;
+    align-items: center;
     gap: var(--size-standart);
+}
+
+.lang-settings {
+    position: relative;
+    margin-left: var(--size-standart-half);
+}
+
+.lang-menu {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    padding: var(--size-half) var(--size-standart-half);
+    border: 1px solid var(--line);
+    transform: translateX(-40%);
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s ease-in-out;
+}
+
+.lang-menu-active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.lang-settings:hover .lang-menu {
+    opacity: 1;
+    pointer-events: auto;
 }
 
 #home {
@@ -172,6 +201,49 @@
 /* ADAPTIVES */
 
 @media (max-width: 920px) {
+    .custom-header {
+        padding: var(--size-standart);
+    }
+
+    .header-nav-container{
+        position: fixed;
+        right: 0;
+        top: 0;
+        z-index: 100;
+        padding: var(--size-doubled);
+        background-color: var(--bg);
+        min-height: 100vh;
+        transform: translateX(100%);
+        transition: 0.5s ease;
+        border-left: 1px solid var(--line);
+    }
+
+    .header-content {
+        width: 90%;
+    }
+
+    .header-nav-open {
+        transform: translateX(0%);
+    }
+
+    .header-nav {
+        flex-direction: column;
+        align-items: start;
+        margin-right: 4rem;
+    }
+
+    .lang-settings {
+        margin: 0;
+    }
+
+    .lang-menu {
+        padding: 0;
+        border: none;
+        transform: none;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
     .home-content-text {
         margin-left: var(--size-doubled);
     }
@@ -191,34 +263,8 @@
 }
 
 @media (max-width: 640px) {
-    .custom-header {
-        padding: var(--size-standart);
-    }
-
-    .header-nav-container{
-        position: fixed;
-        right: 0;
-        top: 0;
-        z-index: 100;
-        padding: var(--size-doubled);
-        background-color: var(--bg);
-        min-height: 100vh;
-        transform: translateX(100%);
-        transition: 0.5s ease;
-        border-left: 1px solid var(--line);
-    }
-
     .header-content {
         width: 100%;
-    }
-
-    .header-nav-open {
-        transform: translateX(0%);
-    }
-
-    .header-nav {
-        flex-direction: column;
-        margin-right: 4rem;
     }
 
     .home-content-text {

@@ -19,20 +19,32 @@ button {
     color: var(--bg);
 }
 
-.burger-menu, .cross-nav {
-    color: var(--text);
+.header-icon-button {
+    font-size: var(--size-standart-half);
+    color: var(--accent);
     width: var(--size-standart-half);
     height: var(--size-standart-half);
+    border: none;
+    background: transparent;
+}
+
+.header-icon-button svg {
+    display: block;
+    width: 1em;
+    height: 1em;
+}
+
+.burger-menu, .cross-nav {
     display: none;
 }
 
 .cross-nav {
-    color: var(--text);
-    display: none;
-    width: var(--size-standart);
-    height: var(--size-standart);
     justify-self: end;
     margin-bottom: var(--size-standart);
+}
+
+.lang-toogle {
+    display: block;
 }
 
 .button-more {
@@ -74,19 +86,14 @@ button {
     transform: translateX(2rem);
 }
 
-
-@media (max-width: 640px) {
-    .header-nav {
-        flex-direction: column;
-        margin-right: 4rem;
-    }
+@media (max-width: 920px) {
 
     .burger-menu, .cross-nav {
         display: block;
     }
-    
-    .burger-menu, .cross-nav {
-        display: block;
+
+    .lang-toogle {
+        display: none;
     }
 
     .scroll-button {

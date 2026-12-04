@@ -16,7 +16,7 @@ export default async function WorkPage({ params }: Props) {
     
     return (
         <>
-            <Works locale={ currentLocale } title_block={ content.navigation.works } works={ content.works } isHomePage={ false } />
+            <Works locale={ currentLocale } title_block="" works={ content.works } isHomePage={ false } />
         </>
     );
 }

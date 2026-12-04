@@ -3,10 +3,11 @@ import { ReactNode } from "react";
 
 type ButtonIconProps = {
     icon: ReactNode;
-    classname: string
+    classname: string;
+    type: string;
 }
 
-const ButtonIconNav = ({ icon, classname }: ButtonIconProps) => {
+const ButtonIconNav = ({ icon, classname, type }: ButtonIconProps) => {
 
     function toogleNavOpen() {
         const headerNav = document.querySelector(".header-nav-container");
@@ -15,8 +16,16 @@ const ButtonIconNav = ({ icon, classname }: ButtonIconProps) => {
         headerNav?.classList.contains("header-nav-open") ? body?.classList.add("inactive-bg") : body?.classList.remove("inactive-bg");
     }
 
+    function toogleLangMenu() {
+        const langMenu = document.querySelector(".lang-menu");
+        langMenu?.classList.toggle('lang-menu-active');
+    }
+
     return (
-        <button type="button" className={ classname } onClick={ () => toogleNavOpen() }>{ icon }</button>
+        <button type="button" className={ `header-icon-button ${classname}` } 
+            onClick={ () => { type === "menu" && toogleNavOpen() } }
+            onMouseEnter={ () => { type === "lang" && toogleLangMenu() } }
+            onMouseLeave={ () => { type === "lang" && toogleLangMenu() } }>{ icon }</button>
     )
 }
 

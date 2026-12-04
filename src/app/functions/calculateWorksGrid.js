@@ -12,5 +12,4 @@ export default function calculateWorksGrid() {
             if((i + 1) % 3 === 0) allWorkItems[i].classList.add('mt-(--size-doubled-half)');
         }
     }
-    console.log(allWorkItems)
 }

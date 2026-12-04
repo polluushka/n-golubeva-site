@@ -5,8 +5,8 @@ export const translations = {
             home: "Главная",
             works: "Портфолио",
             about: "Обо мне",
-            experience: "Опыт и образование",
-            contacts: "Контакты"
+            experience: "Опыт",
+            contacts: "Связаться"
         },
         home: {
             title_normal: "Shaping spaces,",
@@ -131,7 +131,7 @@ export const translations = {
             works: "Works",
             about: "About",
             experience: "Experience",
-            contacts: "Contacts"
+            contacts: "Contact me"
         },
         home: {
             title_normal: "Shaping spaces,",

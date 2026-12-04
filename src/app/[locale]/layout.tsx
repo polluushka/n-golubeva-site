@@ -22,16 +22,12 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
     
     if (locale !== "ru" && locale !== "en") notFound();
     return (
-        <html lang="ru">
-            <body>
-                <div className="app">
-                    <Header locale={ currentLocale } navigation={ content.navigation } name={ content.name } />
-                    <main className="custom-container"> { children } </main>
-                    <Contacts title={ content.contacts.title } description={ content.contacts.description } connection={ content.contacts.connection } />
-                    <Footer name={ content.name } copyright={ content.copyright } development={ content.development } />
-                    <ClientFunctions />
-                </div>
-            </body>
-        </html>
+        <div className="app">
+            <Header locale={ currentLocale } navigation={ content.navigation } name={ content.name } />
+            <main className="custom-container"> { children } </main>
+            <Contacts title={ content.contacts.title } description={ content.contacts.description } connection={ content.contacts.connection } />
+            <Footer name={ content.name } copyright={ content.copyright } development={ content.development } />
+            <ClientFunctions />
+        </div>
     );
 }
